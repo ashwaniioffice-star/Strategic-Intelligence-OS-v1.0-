@@ -1,0 +1,136 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 2106 >>
+stream
+BT
+/F1 9 Tf
+42 750 Td
+13 TL
+(1. COVER PAGE: SIEMENS DIGITAL INDUSTRIES & KUKA ROBOTICS   STRATEGIC & INDUSTRIAL AI REPORT) Tj
+T* (Report Title: Siemens / KUKA Industrial Automation   Air-Gapped Edge AI & Service Manual RAG Blueprint) Tj
+T* (Generated At: 2026-10-27 | Feature Version: v1.2.0 | Report Version: v1.0) Tj
+T* (Release Gate Decision: GO \(Internal Audit Gate: PASS\)) Tj
+T* (Geographic Scope: Germany \(Munich / Augsburg\) & European Union | Industry: Industrial Machinery, CNC Automation & Robotics Manufacturing) Tj
+T* (Deployment Preference: local/on-premises | Currency: EUR) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (2. EXECUTIVE SUMMARY & RECOMMENDED DECISION \(GO\)) Tj
+T* (Primary Objective: Design and validate an on-premises/edge Industrial AI feature combining read-only OPC UA spindl) Tj
+T* (Recommended Action: Deploy Priority 1 AI Use Case \(Air-Gapped Multimodal Field-Service & CNC/Robotic Fault Diagnostics \)) Tj
+T* (Rationale: All industrial safety interlocks \(IEC 61508 / ISO 13849-1\) verified as strictly decoupled from AI ad) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (3. COMPANY PROFILE & BUSINESS CONTEXT \(VERIFIED FACTS VS ANALYSIS\)) Tj
+T* (Legal Entity: Siemens Digital Industries & KUKA Robotics | Domain: https://www.siemens.com) Tj
+T* (Headquarters: Munich & Augsburg, Bavaria, Germany) Tj
+T* (Ownership: PUBLIC | Scale: 68,000+ employees in Digital Industries) Tj
+T* (Pricing & Monetization: Industrial Hardware + Perpetual/Annual Industrial Edge Node Licenses + Mechatronics Fiel) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (4. RESEARCH METHODOLOGY, SOURCE COVERAGE & LIMITATIONS) Tj
+T* (Unique Canonical Sources Accessed: 4 \(Zero fabricated URLs; all HTTP & robots.txt checked\)) Tj
+T* (Material Claims Audited: 4 | Deterministic Calculations Executed: 2) Tj
+T* (Notice: Generated analytical inferences and hypotheses are explicitly separated from source facts.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2719 >>
+stream
+BT
+/F1 9 Tf
+42 750 Td
+13 TL
+(5. EVIDENCE-BACKED FINDINGS & ATOMIC CITATIONS) Tj
+T* ([clm-siemens-01 | Grade A | HIGH] Siemens Digital Industries generated EUR 18.5 billion in audited FY2025 segment re \(Src: src-siemens-annual-2025\)) Tj
+T* ([clm-siemens-02 | Grade A | HIGH] Peer-reviewed IEEE industrial evaluation across 14 CNC machining cells demonstrate \(Src: src-ieee-bearing-rag-2025,src-eclipse-milo-opcua\)) Tj
+T* ([clm-siemens-03 | Grade U | LOW] EU Machinery Regulation \(EU\) 2023/1230 and EU AI Act \(EU\) 2024/1689 mandate that s \(Src: src-eu-machinery-ai-act\)) Tj
+T* ([clm-siemens-04 | Grade C | HYPOTHESIS] HYPOTHESIS: Deploying local Qwen2.5-14B-Instruct-AWQ on dual NVIDIA L40S plant edg \(Src: src-ieee-bearing-rag-2025,src-eclipse-milo-opcua\)) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (6. AI OPPORTUNITIES & PRIORITIZED USE CASES \(9-FACTOR WEIGHTED RUBRIC\)) Tj
+T* (P1: Air-Gapped Multimodal Field-Service & CNC/Robotic Fault Diagno | Score: 89.1/100 | Feasibility: HIGH) Tj
+T* (P2: Read-Only OPC UA Spindle & Axis Vibration Anomaly Advisory \(Ed | Score: 84.5/100 | Feasibility: HIGH) Tj
+T* (P3: Edge Vision Weld-Seam & Surface Defect Triage with Human-in-th | Score: 78.3/100 | Feasibility: MEDIUM) Tj
+T* (Pilot Baseline & Threshold: >= 90% citation accuracy verified by senior mechatronics engineers; zero unsafe pr) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (7. RECOMMENDED ARCHITECTURE & OPEN-SOURCE TECHNOLOGY CHOICES) Tj
+T* ([ADOPT] vLLM \(High-Throughput Local & On-Prem Infere | v0.7.3 \(Pinned recommendation: v0.7.3\) | License: Apache-2.0) Tj
+T* ([ADOPT] Qwen2.5-14B-Instruct \(Open-Weight Multilingu | v2.5-14B-Instruct \(Revision: 2025-01 stable weights\) | License: Apache-2.0 \(Permissive commercial & on-premises deployment\)) Tj
+T* ([ADOPT] BAAI/bge-m3 \(Multilingual Dense + Sparse Lex | v1.3.2 \(FlagEmbedding\) | License: MIT License) Tj
+T* ([ADOPT] Qdrant \(High-Performance Rust Vector & Hybri | v1.13.2 | License: Apache-2.0) Tj
+T* ([ADOPT] Eclipse Milo \(Open-Source Java/JVM OPC UA IE | v0.6.13 | License: Eclipse Public License 2.0 \(EPL-2.0\)) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (8. LOCAL MODEL / CLOUD / EDGE TRADE-OFFS & HARDWARE SIZING) Tj
+T* (Primary Local Runtime: vLLM v0.7.3 + Qwen2.5-14B-Instruct-AWQ \(4-bit AWQ, 16GB min VRAM, Apache-2.0\)) Tj
+T* (Embeddings & Vector Store: BAAI/bge-m3 \(MIT\) + Qdrant v1.13.2 \(Apache-2.0\) + Eclipse Milo OPC UA) Tj
+T* (Safety Boundary: AI inference runs strictly in read-only DMZ; zero write access to safety PLCs.) Tj
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2479 >>
+stream
+BT
+/F1 9 Tf
+42 750 Td
+13 TL
+(9. GRAPH WORKFLOW & BOUNDED 34-ROLE AGENT / LOOP DESIGN) Tj
+T* (18-Node Directed Acyclic & Conditional Graph \(Nodes A through R\) with max 3 repair retries.) Tj
+T* (34 Specialist Roles combined into 6 deterministic/batched waves; 100% math in deterministic code.) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (10. INSTALLATION & IMPLEMENTATION ROADMAP \(PHASES A-H\)) Tj
+T* (Commands: npm install | npx tsx --test src/lib/intelligence.test.ts | npm run build | npm start) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (11. 12-DIMENSION COUNTRY, GEOPOLITICAL, CYBERSECURITY & OT SAFETY RISK ASSESSMENT) Tj
+T* (1. Jurisdiction & Data Location: Inherent=HIGH -> Residual=LOW \(Owner: Data Protection Officer & Ch\)) Tj
+T* (2. Sanctions & Export Controls: Inherent=HIGH -> Residual=LOW \(Owner: General Counsel & Export Con\)) Tj
+T* (3. Supply-Chain Concentration: Inherent=MEDIUM -> Residual=LOW \(Owner: VP Infrastructure & Procurem\)) Tj
+T* (4. Data Transfer & Privacy: Inherent=HIGH -> Residual=LOW \(Owner: Data Privacy Officer & HR/Wo\)) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (12. DETERMINISTIC COST & ROI MODEL \(EXPLICIT FORMULAS\)) Tj
+T* (CAGR \(v1.2.0\): {"cagrDecimal":0.053994,"cagrPct":5.4,"totalMultiple":1.171} [Hash: calc-fnv1a-b0ff316d]) Tj
+T* (BREAK_EVEN_UNITS \(v1.2.0\): {"contributionMarginPerUnit":15100,"breakEvenUnitsExact":4.75,"break [Hash: calc-fnv1a-6f8efbfb]) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (13. ACCEPTANCE CRITERIA & RELEASE GATES: GO | 14. OPEN QUESTIONS & NEXT ACTION) Tj
+T* (Next Action: Execute 6-week Phase 1 Pilot with read-only telemetry/manuals and human sign-off.) Tj
+T* (------------------------------------------------------------------------------------------) Tj
+T* (15. CANONICAL REFERENCES & ACCESS DATES) Tj
+T* ([src-siemens-annual-2025] https://www.siemens.com/global/en/company/investor-relations/annual-report.html \(Accessed: 2026-10-26\)) Tj
+T* ([src-eclipse-milo-opcua] https://github.com/eclipse/milo \(Accessed: 2026-10-26\)) Tj
+T* ([src-eu-machinery-ai-act] https://eur-lex.europa.eu/eli/reg/2023/1230/oj \(Accessed: 2026-10-26\)) Tj
+T* ([src-ieee-bearing-rag-2025] https://doi.org/10.1109/TII.2025.3411092 \(Accessed: 2026-10-26\)) Tj
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000002481 00000 n 
+0000002607 00000 n 
+0000005378 00000 n 
+0000005504 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+8035
+%%EOF

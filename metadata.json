@@ -1,0 +1,6 @@
+{
+  "name": "Strategic Intelligence OS",
+  "description": "Production-grade multi-agent strategic intelligence platform with deterministic financial calculations, evidence provenance auditing, inference cost controls, and bounded verification loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
